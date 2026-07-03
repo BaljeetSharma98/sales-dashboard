@@ -1,21 +1,10 @@
 import DashboardTemplate from "@/components/templates/DashboardTemplate";
 import DashboardContent from "@/components/templates/DashboardContent";
 
-import { Sales } from "@/types/sales";
-
-async function getSales(): Promise<Sales[]> {
-  const res = await fetch(
-    "http://localhost:3000/api/sales",
-    {
-      cache: "no-store",
-    }
-  );
-
-  return res.json();
-}
+import { loadSales } from "@/lib/loadSales";
 
 export default async function DashboardPage() {
-  const sales = await getSales();
+  const sales = await loadSales();
 
   return (
     <DashboardTemplate>
