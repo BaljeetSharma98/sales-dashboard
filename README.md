@@ -83,9 +83,9 @@ The dashboard provides insights including:
 
 ### Dashboard Overview
 
-
-```md
 ![image](https://github.com/user-attachments/assets/4a2a8402-f518-498a-adb6-9b6ae4104b76)
+```md
+
 
 
 ```
