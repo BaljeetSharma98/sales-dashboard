@@ -85,7 +85,7 @@ The dashboard provides insights including:
 
 
 ```md
-<img width="1014" height="338" alt="image" src="https://github.com/user-attachments/assets/4a2a8402-f518-498a-adb6-9b6ae4104b76" />
+![image](https://github.com/user-attachments/assets/4a2a8402-f518-498a-adb6-9b6ae4104b76)
 
 
 ```
