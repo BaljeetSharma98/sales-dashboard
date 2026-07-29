@@ -87,12 +87,6 @@ The dashboard provides insights including:
 ```md
 <img width="1014" height="338" alt="image" src="https://github.com/user-attachments/assets/4a2a8402-f518-498a-adb6-9b6ae4104b76" />
 
-<img width="1002" height="482" alt="image" src="https://github.com/user-attachments/assets/c7a0c633-71f8-477c-a1c7-ae2e1bd53e09" />
-
-<img width="1056" height="778" alt="image" src="https://github.com/user-attachments/assets/684039c2-81a9-4b0c-aed4-ee098a9e7d0d" />
-
-<img width="1038" height="800" alt="image" src="https://github.com/user-attachments/assets/0823fd0b-2369-4d9a-811a-71bf478fa828" />
-
 
 ```
 
